@@ -30,3 +30,16 @@ flowchart TD
   E -->|完成| F
   F --> G
 ```
+
+<details>
+<summary>階段速查｜讀取、執行、產出</summary>
+
+|階段|讀取|執行|產出|
+|---|---|---|---|
+|盤點|課綱、附件|建立教材識別碼|教材清單|
+|擷取|video-capture.md或pdf-material-capture.md|依授權擷取|教材證據|
+|整理|course-notes-format.md|關聯課程事件|私人筆記|
+|驗收|清單、筆記|核對涵蓋率|缺口報告|
+|追問|筆記與來源|查證後回答|附來源答覆|
+
+</details>
